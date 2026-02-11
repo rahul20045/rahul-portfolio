@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahul Kumar Mishra | Developer Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* Premium Background */
+body{
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+    url('https://images.unsplash.com/photo-1519389950473-47ba0277781c') no-repeat center center fixed;
+    background-size:cover;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    font-weight:700;
+    color:#00e5ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00e5ff;
+}
+
+/* Hero Section */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero span{
+    color:#00e5ff;
+}
+
+.hero p{
+    margin-top:15px;
+    max-width:600px;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 30px;
+    background:#00e5ff;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:black;
+}
+
+/* Sections */
+.section{
+    padding:100px 10%;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:32px;
+    color:#00e5ff;
+}
+
+/* Skills */
+.skills-list{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.skill{
+    padding:10px 20px;
+    background:#00e5ff;
+    color:black;
+    border-radius:20px;
+    font-weight:500;
+}
+
+/* Contact Cards */
+.contact-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.contact-card{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    width:250px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.4s;
+    backdrop-filter:blur(10px);
+}
+
+.contact-card:hover{
+    transform:translateY(-10px);
+    background:#00e5ff;
+    color:black;
+}
+
+.contact-card a{
+    text-decoration:none;
+    color:white;
+}
+
+.contact-card:hover a{
+    color:black;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.6);
+}
+
+/* Responsive */
+@media(max-width:768px){
+    nav{
+        padding:20px;
+    }
+    nav ul{
+        display:none;
+    }
+    .hero h1{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>RAHUL Kr. Mishra (Raghav)</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Hi, I'm <span>Rahul Kumar Mishra</span></h1>
+    <p>Web Developer | Cloud Enthusiast | C++ Programmer</p>
+    <button class="btn">Download Resume</button>
+</section>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        Passionate Computer Science student focused on Web Development, 
+        Data Structures, C++ programming and Cloud deployment.
+    </p>
+</section>
+
+<section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-list">
+        <div class="skill">C++</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">Cloud Basics</div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <h3>Email</h3>
+            <a href="mailto:rahul2004445@gmail.com">
+                rahul2004445@gmail.com
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/rahul-kumar-mishra-03115b349/" target="_blank">
+                View Profile
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>GitHub</h3>
+            <a href="https://github.com/rahul20045" target="_blank">
+                Visit GitHub
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Rahul Kumar Mishra | Developer Portfolio
+</footer>
+
+</body>
+</html>
